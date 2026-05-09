@@ -1,0 +1,8 @@
+[project]
+name = "task-scheduler-py"
+version = "0.1.0"
+description = "A small cron-style task scheduler with HTTP control plane"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
